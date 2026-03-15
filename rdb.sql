@@ -1,6 +1,12 @@
+-- Завдання 1
+
 CREATE DATABASE pandemic;
 
 USE pandemic;
+
+SELECT * FROM infectious_cases;
+
+-- Завдання 2
 
 SELECT COUNT(*) FROM infectious_cases;
 
@@ -59,6 +65,8 @@ ON ic.Entity = c.entity AND ic.Code = c.code;
 SELECT * FROM cases;
 
 
+-- Завдання 3
+
 SELECT 
     country_id,
     AVG(number_rabies) AS avg_rabies,
@@ -72,6 +80,8 @@ ORDER BY avg_rabies DESC
 LIMIT 10;
 
 
+-- Завдання 4
+
 SELECT
     year,
     MAKEDATE(year, 1) AS first_day_of_year,
@@ -79,6 +89,8 @@ SELECT
     TIMESTAMPDIFF(YEAR, MAKEDATE(year, 1), CURDATE()) AS year_difference
 FROM cases;
 
+
+-- Завдання 5
 
 DELIMITER //
 
